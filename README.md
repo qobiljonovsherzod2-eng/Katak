@@ -1,5 +1,7 @@
 # Katak
 # Katak — Free & Lightweight Excel Alternative
+<img width="1920" height="1040" alt="githubKatak" src="https://github.com/user-attachments/assets/163cee8e-2581-4323-816d-ba102f19da9a" />
+
 
 Lightweight and fast spreadsheet application with a **5-language interface**. Designed for quick data entry, basic calculations, and CSV management without heavy system requirements.
 
